@@ -1,0 +1,6 @@
+/home/vkduy/Downloads/Lab_1/IrRemoteControl/Core/Src/main.c:72:5:main	2
+/home/vkduy/Downloads/Lab_1/IrRemoteControl/Core/Src/main.c:133:6:SystemClock_Config	4
+/home/vkduy/Downloads/Lab_1/IrRemoteControl/Core/Src/main.c:186:13:MX_TIM6_Init	3
+/home/vkduy/Downloads/Lab_1/IrRemoteControl/Core/Src/main.c:224:13:MX_USART1_UART_Init	2
+/home/vkduy/Downloads/Lab_1/IrRemoteControl/Core/Src/main.c:257:13:MX_GPIO_Init	1
+/home/vkduy/Downloads/Lab_1/IrRemoteControl/Core/Src/main.c:302:6:Error_Handler	1

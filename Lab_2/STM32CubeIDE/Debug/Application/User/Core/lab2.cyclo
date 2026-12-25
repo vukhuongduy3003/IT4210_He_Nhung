@@ -1,0 +1,16 @@
+../Application/User/Core/lab2.c:14:16:bcd	1
+../Application/User/Core/lab2.c:15:16:dec	3
+../Application/User/Core/lab2.c:18:12:valid	14
+../Application/User/Core/lab2.c:24:19:SetTime	2
+../Application/User/Core/lab2.c:30:19:GetTime	5
+../Application/User/Core/lab2.c:38:13:sendText	1
+../Application/User/Core/lab2.c:49:13:screen	2
+../Application/User/Core/lab2.c:66:12:findID	3
+../Application/User/Core/lab2.c:70:13:idle	2
+../Application/User/Core/lab2.c:84:13:onCard	7
+../Application/User/Core/lab2.c:108:13:pollCard	7
+../Application/User/Core/lab2.c:133:6:HAL_UART_RxCpltCallback	8
+../Application/User/Core/lab2.c:147:12:pair	1
+../Application/User/Core/lab2.c:148:13:command	15
+../Application/User/Core/lab2.c:177:6:Lab2_Init	2
+../Application/User/Core/lab2.c:192:6:Lab2_Loop	5

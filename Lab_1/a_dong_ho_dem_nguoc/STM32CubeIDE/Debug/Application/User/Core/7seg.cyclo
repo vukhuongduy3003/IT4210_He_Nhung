@@ -1,0 +1,2 @@
+../Application/User/Core/7seg.c:27:6:Set7SegDisplayValue	1
+../Application/User/Core/7seg.c:32:6:Run7SegDisplay	16
