@@ -61,8 +61,8 @@ all: main-build
 main-build: b_dieu_khien_tu_xa_NEC.elf secondary-outputs
 
 # Tool invocations
-b_dieu_khien_tu_xa_NEC.elf b_dieu_khien_tu_xa_NEC.map: $(OBJS) $(USER_OBJS) /home/vkduy/Downloads/Lab_1/b_dieu_khien_tu_xa_NEC/STM32CubeIDE/STM32F429ZITX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
-	arm-none-eabi-gcc -o "b_dieu_khien_tu_xa_NEC.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"/home/vkduy/Downloads/Lab_1/b_dieu_khien_tu_xa_NEC/STM32CubeIDE/STM32F429ZITX_FLASH.ld" --specs=nosys.specs -Wl,-Map="b_dieu_khien_tu_xa_NEC.map" -Wl,--gc-sections -static -z noexecstack --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+b_dieu_khien_tu_xa_NEC.elf b_dieu_khien_tu_xa_NEC.map: $(OBJS) $(USER_OBJS) /home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/b_dieu_khien_tu_xa_NEC/STM32CubeIDE/STM32F429ZITX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
+	arm-none-eabi-gcc -o "b_dieu_khien_tu_xa_NEC.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"/home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/b_dieu_khien_tu_xa_NEC/STM32CubeIDE/STM32F429ZITX_FLASH.ld" --specs=nosys.specs -Wl,-Map="b_dieu_khien_tu_xa_NEC.map" -Wl,--gc-sections -static -z noexecstack --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
 	@echo 'Finished building target: $@'
 	@echo ' '
 

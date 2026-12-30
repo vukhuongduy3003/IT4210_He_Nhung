@@ -1,7 +1,7 @@
-/home/vkduy/Downloads/Lab_1/LED_don/Core/Src/main.c:65:6:WriteLEDs	9
-/home/vkduy/Downloads/Lab_1/LED_don/Core/Src/main.c:109:6:DisplayLEDs	16
-/home/vkduy/Downloads/Lab_1/LED_don/Core/Src/main.c:174:5:main	7
-/home/vkduy/Downloads/Lab_1/LED_don/Core/Src/main.c:266:6:SystemClock_Config	4
-/home/vkduy/Downloads/Lab_1/LED_don/Core/Src/main.c:319:13:MX_TIM6_Init	3
-/home/vkduy/Downloads/Lab_1/LED_don/Core/Src/main.c:357:13:MX_GPIO_Init	1
-/home/vkduy/Downloads/Lab_1/LED_don/Core/Src/main.c:416:6:Error_Handler	1
+/home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/LED_don/Core/Src/main.c:65:6:WriteLEDs	9
+/home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/LED_don/Core/Src/main.c:109:6:DisplayLEDs	16
+/home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/LED_don/Core/Src/main.c:174:5:main	7
+/home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/LED_don/Core/Src/main.c:266:6:SystemClock_Config	4
+/home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/LED_don/Core/Src/main.c:319:13:MX_TIM6_Init	3
+/home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/LED_don/Core/Src/main.c:357:13:MX_GPIO_Init	1
+/home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/LED_don/Core/Src/main.c:416:6:Error_Handler	1

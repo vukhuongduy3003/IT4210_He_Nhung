@@ -1,5 +1,5 @@
 Drivers/STM32F4xx_HAL_Driver/stm32f4xx_hal_gpio.o: \
- /home/vkduy/Downloads/Lab_1/LED_don/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c \
+ /home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/LED_don/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c \
  ../../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h \
  ../../Core/Inc/stm32f4xx_hal_conf.h \
  ../../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h \

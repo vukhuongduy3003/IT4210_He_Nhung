@@ -1,5 +1,0 @@
-/home/vkduy/Downloads/Lab_1/IrRemoteControl/Core/Src/stm32f4xx_hal_msp.c:62:6:HAL_MspInit	1
-/home/vkduy/Downloads/Lab_1/IrRemoteControl/Core/Src/stm32f4xx_hal_msp.c:85:6:HAL_TIM_Base_MspInit	2
-/home/vkduy/Downloads/Lab_1/IrRemoteControl/Core/Src/stm32f4xx_hal_msp.c:111:6:HAL_TIM_Base_MspDeInit	2
-/home/vkduy/Downloads/Lab_1/IrRemoteControl/Core/Src/stm32f4xx_hal_msp.c:136:6:HAL_UART_MspInit	2
-/home/vkduy/Downloads/Lab_1/IrRemoteControl/Core/Src/stm32f4xx_hal_msp.c:173:6:HAL_UART_MspDeInit	2

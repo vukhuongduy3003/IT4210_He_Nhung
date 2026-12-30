@@ -32,11 +32,11 @@
 
 /* Private define ------------------------------------------------------------*/
 /* USER CODE BEGIN PD */
-#define KEY_OK      0x100
-#define KEY_1       0x101
-#define KEY_2       0x102
-#define KEY_3       0x103
-#define KEY_4       0x104
+#define KEY_OK      0x1C
+#define KEY_1       0x45
+#define KEY_2       0x46
+#define KEY_3       0x47
+#define KEY_4       0x44
 
 #define LED_DELAY   200
 /* USER CODE END PD */
@@ -65,7 +65,6 @@ static volatile uint8_t command_ok = 0;
 static uint8_t LED_Value = 0;
 static uint8_t LED_Mode = 0;
 static uint8_t LED_Step = 0;
-static uint8_t LED_Cycle = 0;
 
 static uint32_t LED_LastTick = 0;
 
@@ -100,7 +99,6 @@ void StartEffect(uint8_t mode)
 {
     LED_Mode = mode;
     LED_Step = 0;
-    LED_Cycle = 0;
 
     LED_LastTick = HAL_GetTick() - LED_DELAY;
 
@@ -179,13 +177,7 @@ void RunEffect(void)
     if (LED_Step >= length)
     {
         LED_Step = 0;
-        LED_Cycle++;
 
-        if (LED_Cycle >= 2)
-        {
-            LED_Mode = 0;
-            DisplayLEDs(0x00);
-        }
     }
 }
 
@@ -537,7 +529,7 @@ static void MX_GPIO_Init(void)
 
   /*Configure GPIO pin Output Level */
   HAL_GPIO_WritePin(GPIOD, GPIO_PIN_8|GPIO_PIN_9|GPIO_PIN_10|GPIO_PIN_11
-                          |GPIO_PIN_12|GPIO_PIN_13|GPIO_PIN_14|GPIO_PIN_15, GPIO_PIN_RESET);
+                          |GPIO_PIN_12|GPIO_PIN_13|GPIO_PIN_14|GPIO_PIN_15, GPIO_PIN_SET);
 
   /*Configure GPIO pin Output Level */
   HAL_GPIO_WritePin(GPIOG, GPIO_PIN_2|GPIO_PIN_3|GPIO_PIN_4|GPIO_PIN_13
@@ -558,7 +550,7 @@ static void MX_GPIO_Init(void)
                           |GPIO_PIN_12|GPIO_PIN_13|GPIO_PIN_14|GPIO_PIN_15;
   GPIO_InitStruct.Mode = GPIO_MODE_OUTPUT_PP;
   GPIO_InitStruct.Pull = GPIO_NOPULL;
-  GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
+  GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_HIGH;
   HAL_GPIO_Init(GPIOD, &GPIO_InitStruct);
 
   /*Configure GPIO pins : PG2 PG3 PG4 PG13

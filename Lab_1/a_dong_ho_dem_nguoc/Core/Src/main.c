@@ -305,13 +305,10 @@ int main(void)
   /* USER CODE BEGIN WHILE */
   while (1)
   {
-	HandleButtons();
-
-	CountdownTask();
-
-	AlarmTask();
-
-	DisplayTask();
+      HandleButtons();
+      CountdownTask();
+      AlarmTask();
+      DisplayTask();
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
@@ -395,8 +392,10 @@ static void MX_GPIO_Init(void)
                           |GPIO_PIN_12|GPIO_PIN_13|GPIO_PIN_14|GPIO_PIN_15, GPIO_PIN_RESET);
 
   /*Configure GPIO pin Output Level */
-  HAL_GPIO_WritePin(GPIOG, GPIO_PIN_2|GPIO_PIN_3|GPIO_PIN_4|GPIO_PIN_5
-                          |GPIO_PIN_13|GPIO_PIN_14, GPIO_PIN_RESET);
+  HAL_GPIO_WritePin(GPIOG, GPIO_PIN_2|GPIO_PIN_3|GPIO_PIN_4|GPIO_PIN_5, GPIO_PIN_SET);
+
+  /*Configure GPIO pin Output Level */
+  HAL_GPIO_WritePin(GPIOG, GPIO_PIN_13|GPIO_PIN_14, GPIO_PIN_RESET);
 
   /*Configure GPIO pin : PA0 */
   GPIO_InitStruct.Pin = GPIO_PIN_0;

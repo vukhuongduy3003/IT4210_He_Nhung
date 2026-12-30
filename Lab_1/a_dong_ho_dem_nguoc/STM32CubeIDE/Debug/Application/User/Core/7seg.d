@@ -1,4 +1,5 @@
-Application/User/Core/7seg.o: ../Application/User/Core/7seg.c \
+Application/User/Core/7seg.o: \
+ /home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/a_dong_ho_dem_nguoc/Core/Src/7seg.c \
  ../../Core/Inc/main.h \
  ../../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h \
  ../../Core/Inc/stm32f4xx_hal_conf.h \

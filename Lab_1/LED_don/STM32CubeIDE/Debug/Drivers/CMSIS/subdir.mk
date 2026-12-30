@@ -5,7 +5,7 @@
 
 # Add inputs and outputs from these tool invocations to the build variables 
 C_SRCS += \
-/home/vkduy/Downloads/Lab_1/LED_don/Core/Src/system_stm32f4xx.c 
+/home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/LED_don/Core/Src/system_stm32f4xx.c 
 
 OBJS += \
 ./Drivers/CMSIS/system_stm32f4xx.o 
@@ -15,7 +15,7 @@ C_DEPS += \
 
 
 # Each subdirectory must supply rules for building sources it contributes
-Drivers/CMSIS/system_stm32f4xx.o: /home/vkduy/Downloads/Lab_1/LED_don/Core/Src/system_stm32f4xx.c Drivers/CMSIS/subdir.mk
+Drivers/CMSIS/system_stm32f4xx.o: /home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/LED_don/Core/Src/system_stm32f4xx.c Drivers/CMSIS/subdir.mk
 	arm-none-eabi-gcc "$<" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F429xx -c -I../../Core/Inc -I../../Drivers/STM32F4xx_HAL_Driver/Inc -I../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -ftls-model=local-exec -MMD -MP -MF"$(@:%.o=%.d)" -MT"$@" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "$@"
 
 clean: clean-Drivers-2f-CMSIS

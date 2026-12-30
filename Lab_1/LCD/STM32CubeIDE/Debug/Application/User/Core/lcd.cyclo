@@ -1,4 +1,0 @@
-../Application/User/Core/lcd.c:12:6:LCD_Send_Command	1
-../Application/User/Core/lcd.c:24:6:LCD_Write_One_Char	1
-../Application/User/Core/lcd.c:35:6:LCD_Write_String	2
-../Application/User/Core/lcd.c:46:6:LCD_init	1

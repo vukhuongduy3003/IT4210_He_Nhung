@@ -1,4 +1,4 @@
-../Application/User/Core/lcd.c:12:6:LCD_Send_Command	16	static
-../Application/User/Core/lcd.c:24:6:LCD_Write_One_Char	16	static
-../Application/User/Core/lcd.c:35:6:LCD_Write_String	24	static
-../Application/User/Core/lcd.c:46:6:LCD_init	8	static
+/home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/b_dieu_khien_tu_xa_NEC/Core/Src/lcd.c:12:6:LCD_Send_Command	16	static
+/home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/b_dieu_khien_tu_xa_NEC/Core/Src/lcd.c:24:6:LCD_Write_One_Char	16	static
+/home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/b_dieu_khien_tu_xa_NEC/Core/Src/lcd.c:35:6:LCD_Write_String	24	static
+/home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/b_dieu_khien_tu_xa_NEC/Core/Src/lcd.c:46:6:LCD_init	8	static

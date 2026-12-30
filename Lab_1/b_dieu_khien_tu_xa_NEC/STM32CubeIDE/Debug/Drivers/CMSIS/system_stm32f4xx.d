@@ -1,5 +1,5 @@
 Drivers/CMSIS/system_stm32f4xx.o: \
- /home/vkduy/Downloads/Lab_1/b_dieu_khien_tu_xa_NEC/Core/Src/system_stm32f4xx.c \
+ /home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/b_dieu_khien_tu_xa_NEC/Core/Src/system_stm32f4xx.c \
  ../../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h \
  ../../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f429xx.h \
  ../../Drivers/CMSIS/Include/core_cm4.h \

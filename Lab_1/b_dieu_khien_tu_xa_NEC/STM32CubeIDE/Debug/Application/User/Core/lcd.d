@@ -1,4 +1,5 @@
-Application/User/Core/lcd.o: ../Application/User/Core/lcd.c \
+Application/User/Core/lcd.o: \
+ /home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/b_dieu_khien_tu_xa_NEC/Core/Src/lcd.c \
  ../../Core/Inc/main.h \
  ../../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h \
  ../../Core/Inc/stm32f4xx_hal_conf.h \

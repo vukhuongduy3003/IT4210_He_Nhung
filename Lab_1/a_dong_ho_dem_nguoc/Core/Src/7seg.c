@@ -37,7 +37,7 @@ void Run7SegDisplay(void)
     HAL_GPIO_WritePin(GPIOG,
         GPIO_PIN_2 | GPIO_PIN_3 |
         GPIO_PIN_4 | GPIO_PIN_5,
-        GPIO_PIN_RESET);
+        GPIO_PIN_SET);
 
     // Chon chu so can hien thi
     if (pos == 0)
@@ -117,26 +117,26 @@ void Run7SegDisplay(void)
         HAL_GPIO_WritePin(PORT_7SEG_P,
             PIN_7SEG_P, GPIO_PIN_RESET);
 
-    // Bat LED tuong ung
+    // Bat LED tuong ung (COM muc thap, khong dung transistor)
     if (pos == 0)
     {
         HAL_GPIO_WritePin(GPIOG,
-            GPIO_PIN_2, GPIO_PIN_SET);
+            GPIO_PIN_2, GPIO_PIN_RESET);
     }
     else if (pos == 1)
     {
         HAL_GPIO_WritePin(GPIOG,
-            GPIO_PIN_3, GPIO_PIN_SET);
+            GPIO_PIN_3, GPIO_PIN_RESET);
     }
     else if (pos == 2)
     {
         HAL_GPIO_WritePin(GPIOG,
-            GPIO_PIN_4, GPIO_PIN_SET);
+            GPIO_PIN_4, GPIO_PIN_RESET);
     }
     else
     {
         HAL_GPIO_WritePin(GPIOG,
-            GPIO_PIN_5, GPIO_PIN_SET);
+            GPIO_PIN_5, GPIO_PIN_RESET);
     }
 
     pos++;

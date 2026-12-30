@@ -5,19 +5,19 @@
 
 # Add inputs and outputs from these tool invocations to the build variables 
 C_SRCS += \
-/home/vkduy/Downloads/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c \
-/home/vkduy/Downloads/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c \
-/home/vkduy/Downloads/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c \
-/home/vkduy/Downloads/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c \
-/home/vkduy/Downloads/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c \
-/home/vkduy/Downloads/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c \
-/home/vkduy/Downloads/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c \
-/home/vkduy/Downloads/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c \
-/home/vkduy/Downloads/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c \
-/home/vkduy/Downloads/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c \
-/home/vkduy/Downloads/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c \
-/home/vkduy/Downloads/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c \
-/home/vkduy/Downloads/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c 
+/home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c \
+/home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c \
+/home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c \
+/home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c \
+/home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c \
+/home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c \
+/home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c \
+/home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c \
+/home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c \
+/home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c \
+/home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c \
+/home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c \
+/home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c 
 
 OBJS += \
 ./Drivers/STM32F4xx_HAL_Driver/stm32f4xx_hal.o \
@@ -51,31 +51,31 @@ C_DEPS += \
 
 
 # Each subdirectory must supply rules for building sources it contributes
-Drivers/STM32F4xx_HAL_Driver/stm32f4xx_hal.o: /home/vkduy/Downloads/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c Drivers/STM32F4xx_HAL_Driver/subdir.mk
+Drivers/STM32F4xx_HAL_Driver/stm32f4xx_hal.o: /home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c Drivers/STM32F4xx_HAL_Driver/subdir.mk
 	arm-none-eabi-gcc "$<" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F429xx -c -I../../Core/Inc -I../../Drivers/STM32F4xx_HAL_Driver/Inc -I../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -ftls-model=local-exec -MMD -MP -MF"$(@:%.o=%.d)" -MT"$@" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "$@"
-Drivers/STM32F4xx_HAL_Driver/stm32f4xx_hal_cortex.o: /home/vkduy/Downloads/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c Drivers/STM32F4xx_HAL_Driver/subdir.mk
+Drivers/STM32F4xx_HAL_Driver/stm32f4xx_hal_cortex.o: /home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c Drivers/STM32F4xx_HAL_Driver/subdir.mk
 	arm-none-eabi-gcc "$<" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F429xx -c -I../../Core/Inc -I../../Drivers/STM32F4xx_HAL_Driver/Inc -I../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -ftls-model=local-exec -MMD -MP -MF"$(@:%.o=%.d)" -MT"$@" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "$@"
-Drivers/STM32F4xx_HAL_Driver/stm32f4xx_hal_dma.o: /home/vkduy/Downloads/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c Drivers/STM32F4xx_HAL_Driver/subdir.mk
+Drivers/STM32F4xx_HAL_Driver/stm32f4xx_hal_dma.o: /home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c Drivers/STM32F4xx_HAL_Driver/subdir.mk
 	arm-none-eabi-gcc "$<" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F429xx -c -I../../Core/Inc -I../../Drivers/STM32F4xx_HAL_Driver/Inc -I../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -ftls-model=local-exec -MMD -MP -MF"$(@:%.o=%.d)" -MT"$@" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "$@"
-Drivers/STM32F4xx_HAL_Driver/stm32f4xx_hal_dma_ex.o: /home/vkduy/Downloads/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c Drivers/STM32F4xx_HAL_Driver/subdir.mk
+Drivers/STM32F4xx_HAL_Driver/stm32f4xx_hal_dma_ex.o: /home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c Drivers/STM32F4xx_HAL_Driver/subdir.mk
 	arm-none-eabi-gcc "$<" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F429xx -c -I../../Core/Inc -I../../Drivers/STM32F4xx_HAL_Driver/Inc -I../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -ftls-model=local-exec -MMD -MP -MF"$(@:%.o=%.d)" -MT"$@" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "$@"
-Drivers/STM32F4xx_HAL_Driver/stm32f4xx_hal_exti.o: /home/vkduy/Downloads/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c Drivers/STM32F4xx_HAL_Driver/subdir.mk
+Drivers/STM32F4xx_HAL_Driver/stm32f4xx_hal_exti.o: /home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c Drivers/STM32F4xx_HAL_Driver/subdir.mk
 	arm-none-eabi-gcc "$<" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F429xx -c -I../../Core/Inc -I../../Drivers/STM32F4xx_HAL_Driver/Inc -I../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -ftls-model=local-exec -MMD -MP -MF"$(@:%.o=%.d)" -MT"$@" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "$@"
-Drivers/STM32F4xx_HAL_Driver/stm32f4xx_hal_flash.o: /home/vkduy/Downloads/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c Drivers/STM32F4xx_HAL_Driver/subdir.mk
+Drivers/STM32F4xx_HAL_Driver/stm32f4xx_hal_flash.o: /home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c Drivers/STM32F4xx_HAL_Driver/subdir.mk
 	arm-none-eabi-gcc "$<" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F429xx -c -I../../Core/Inc -I../../Drivers/STM32F4xx_HAL_Driver/Inc -I../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -ftls-model=local-exec -MMD -MP -MF"$(@:%.o=%.d)" -MT"$@" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "$@"
-Drivers/STM32F4xx_HAL_Driver/stm32f4xx_hal_flash_ex.o: /home/vkduy/Downloads/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c Drivers/STM32F4xx_HAL_Driver/subdir.mk
+Drivers/STM32F4xx_HAL_Driver/stm32f4xx_hal_flash_ex.o: /home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c Drivers/STM32F4xx_HAL_Driver/subdir.mk
 	arm-none-eabi-gcc "$<" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F429xx -c -I../../Core/Inc -I../../Drivers/STM32F4xx_HAL_Driver/Inc -I../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -ftls-model=local-exec -MMD -MP -MF"$(@:%.o=%.d)" -MT"$@" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "$@"
-Drivers/STM32F4xx_HAL_Driver/stm32f4xx_hal_flash_ramfunc.o: /home/vkduy/Downloads/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c Drivers/STM32F4xx_HAL_Driver/subdir.mk
+Drivers/STM32F4xx_HAL_Driver/stm32f4xx_hal_flash_ramfunc.o: /home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c Drivers/STM32F4xx_HAL_Driver/subdir.mk
 	arm-none-eabi-gcc "$<" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F429xx -c -I../../Core/Inc -I../../Drivers/STM32F4xx_HAL_Driver/Inc -I../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -ftls-model=local-exec -MMD -MP -MF"$(@:%.o=%.d)" -MT"$@" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "$@"
-Drivers/STM32F4xx_HAL_Driver/stm32f4xx_hal_gpio.o: /home/vkduy/Downloads/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c Drivers/STM32F4xx_HAL_Driver/subdir.mk
+Drivers/STM32F4xx_HAL_Driver/stm32f4xx_hal_gpio.o: /home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c Drivers/STM32F4xx_HAL_Driver/subdir.mk
 	arm-none-eabi-gcc "$<" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F429xx -c -I../../Core/Inc -I../../Drivers/STM32F4xx_HAL_Driver/Inc -I../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -ftls-model=local-exec -MMD -MP -MF"$(@:%.o=%.d)" -MT"$@" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "$@"
-Drivers/STM32F4xx_HAL_Driver/stm32f4xx_hal_pwr.o: /home/vkduy/Downloads/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c Drivers/STM32F4xx_HAL_Driver/subdir.mk
+Drivers/STM32F4xx_HAL_Driver/stm32f4xx_hal_pwr.o: /home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c Drivers/STM32F4xx_HAL_Driver/subdir.mk
 	arm-none-eabi-gcc "$<" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F429xx -c -I../../Core/Inc -I../../Drivers/STM32F4xx_HAL_Driver/Inc -I../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -ftls-model=local-exec -MMD -MP -MF"$(@:%.o=%.d)" -MT"$@" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "$@"
-Drivers/STM32F4xx_HAL_Driver/stm32f4xx_hal_pwr_ex.o: /home/vkduy/Downloads/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c Drivers/STM32F4xx_HAL_Driver/subdir.mk
+Drivers/STM32F4xx_HAL_Driver/stm32f4xx_hal_pwr_ex.o: /home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c Drivers/STM32F4xx_HAL_Driver/subdir.mk
 	arm-none-eabi-gcc "$<" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F429xx -c -I../../Core/Inc -I../../Drivers/STM32F4xx_HAL_Driver/Inc -I../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -ftls-model=local-exec -MMD -MP -MF"$(@:%.o=%.d)" -MT"$@" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "$@"
-Drivers/STM32F4xx_HAL_Driver/stm32f4xx_hal_rcc.o: /home/vkduy/Downloads/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c Drivers/STM32F4xx_HAL_Driver/subdir.mk
+Drivers/STM32F4xx_HAL_Driver/stm32f4xx_hal_rcc.o: /home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c Drivers/STM32F4xx_HAL_Driver/subdir.mk
 	arm-none-eabi-gcc "$<" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F429xx -c -I../../Core/Inc -I../../Drivers/STM32F4xx_HAL_Driver/Inc -I../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -ftls-model=local-exec -MMD -MP -MF"$(@:%.o=%.d)" -MT"$@" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "$@"
-Drivers/STM32F4xx_HAL_Driver/stm32f4xx_hal_rcc_ex.o: /home/vkduy/Downloads/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c Drivers/STM32F4xx_HAL_Driver/subdir.mk
+Drivers/STM32F4xx_HAL_Driver/stm32f4xx_hal_rcc_ex.o: /home/vkduy/Downloads/IT4210_He_Nhung/Lab_1/a_dong_ho_dem_nguoc/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c Drivers/STM32F4xx_HAL_Driver/subdir.mk
 	arm-none-eabi-gcc "$<" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F429xx -c -I../../Core/Inc -I../../Drivers/STM32F4xx_HAL_Driver/Inc -I../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -ftls-model=local-exec -MMD -MP -MF"$(@:%.o=%.d)" -MT"$@" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "$@"
 
 clean: clean-Drivers-2f-STM32F4xx_HAL_Driver
